@@ -1,0 +1,144 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+      /* background-color: cadetblue; */
+}
+img{
+     height:40px;
+     width:40px;
+}
+.menu{
+        font-size:30px;
+}
+input:checked~.anchor {
+             background-color: cadetblue;
+             left:0%;
+}
+input{
+       display:none;
+}
+label{
+        display:none;
+}
+.overall{
+          display:flex;
+          justify-content: space-between;
+          align-items: center;
+          background-color:cornsilk; 
+          padding:10px 50px;
+          position:fixed;
+         width:95%;
+         left:50%;
+         transform:translateX(-50%);
+         top:20px;
+         color:black;
+}       
+.anchor{
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        font-size:25px;
+        /* position:relative; */
+         gap:40px;
+        /* padding:5px 0px;
+        color:black;
+        text-decoration: none; */
+} 
+.anchor a{
+           padding:5px 0px;
+           color:black;
+           text-decoration: none;
+           position:relative;
+}    
+.anchor a::before{
+              position:absolute;
+              left:0px;
+              bottom:0px;
+              content:"";
+              height:0px;
+              width:0%;
+              /* background-color:chartreuse; */
+              transition: all 1s;
+              z-index:-1;
+}  
+.anchor a::after{
+                  position:absolute;
+                  right:0px;
+                  top:0px;
+                  content:"";
+                  height:0px;
+                  width:0px;
+                  /* background-color:lime; */
+                  transition:all 1s;
+                  z-index:-1;
+}
+.anchor a:hover::before, .anchor a::after{
+    width:100%;
+    height:100%;
+}
+.boxes{
+         display:flex;
+         justify-content: center;
+         align-items:center;
+} 
+.homebox {
+           min-height:100vh;
+           display:flex;
+           align-items:center;
+           justify-content: center;
+           background-color: chocolate;
+           font-size: 60px;
+}
+.aboutbox {
+           min-height:100vh;
+           display:flex;
+           align-items:center;
+           justify-content: center;
+           background-color:crimson;
+           font-size:60px;
+}
+.contactbox {
+           min-height:100vh;
+           display:flex;
+           align-items:center;
+           justify-content: center;
+           background-color:darkmagenta;
+           font-size: 60px;
+}
+.servicebox {
+           min-height:100vh;
+           display:flex;
+           align-items:center;
+           justify-content: center;
+           background-color:darkolivegreen;
+           font-size: 60px;
+}
+
+@media only screen and (min-width:300px) and (max-width:700px){
+
+    label{
+            display:block;
+    }
+    .anchor{
+             background-color: antiquewhite;
+             position:fixed;
+             left:650px;
+             top:60px;
+             width:100%;
+             flex-direction: column;
+             height:80vh;
+             transition:all 1s;
+
+    }
+}
+
+
+        
+        
+        
+
+
